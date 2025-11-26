@@ -1,16 +1,19 @@
 {
-  "version": "1.0.0",
-  "expiry_date": "2025-12-31",
-  "users": {
-    "weldon": "password123",
-    "testuser": "abc123",
-    "zhonglingzhi": "zhonglingzhi366",
-    "weldon": "weldon123"
-  },
-  "messages": {
-    "update_required": "当前版本已过期，请下载最新版本。",
-    "login_failed": "账号或密码错误，请重试。",
-    "license_expired": "软件已过期，请联系管理员更新授权。"
-  }
+  "accounts": [
+    {
+      "username": "weldon",
+      "password": "weldon123", 
+      "expire_date": "2035-12-31",
+      "role": "standard",
+      "note": "测试账号"
+    },
+    {
+      "username": "zhonglingzhi",
+      "password": "zhonglingzhi366",
+      "expire_date": "2026-01-15",
+      "role": "vip",
+      "note": "VIP用户"
+    }
+  ],
+  "last_update": "2025-11-26"
 }
-
