@@ -13,7 +13,15 @@
       "expire_date": "2026-01-15",
       "role": "vip",
       "note": "VIP用户"
+    },
+    {
+      "username": "guoquceshi",
+      "password": "guoquceshi123",
+      "expire_date": "2025-01-15",
+      "role": "vip",
+      "note": "VIP用户"
     }
   ],
   "last_update": "2025-11-26"
 }
+
