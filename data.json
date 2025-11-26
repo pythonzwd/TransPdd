@@ -4,7 +4,8 @@
   "users": {
     "weldon": "password123",
     "testuser": "abc123",
-    "zhonglingzhi": "zhonglingzhi366"
+    "zhonglingzhi": "zhonglingzhi366",
+    "weldon": "weldon123"
   },
   "messages": {
     "update_required": "当前版本已过期，请下载最新版本。",
@@ -12,3 +13,4 @@
     "license_expired": "软件已过期，请联系管理员更新授权。"
   }
 }
+
